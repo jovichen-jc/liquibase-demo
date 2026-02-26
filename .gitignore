@@ -1,0 +1,3 @@
+liquibase.properties
+*.log
+target/
